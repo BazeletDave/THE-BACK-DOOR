@@ -38,3 +38,7 @@ THE BACK DOOR is the creative entry point to David Grand's public work. Explore 
 | [From Code to Consciousness](https://github.com/BazeletDave/from-code-to-consciousness) | Published book companion repository |
 
 Fiction and institutional research are distinct bodies of work. Their connection is shared authorship and thematic inquiry, not evidence of fictional events or institutional endorsement.
+
+## Founder and institutional chronology
+
+[David Grand | Historical chronology and evidence register](https://github.com/BazeletDave/ConsciousAI/blob/main/FOUNDER_CHRONOLOGY.md) is the canonical public reference for the founder's professional history, ZERO provenance, academic milestones and project classifications. The chronology provides author context only; fictional events are not empirical evidence.
